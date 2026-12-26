@@ -21,3 +21,6 @@ outputs/**
 # compiled converter, Python cache
 converters/lhe_to_root_new
 __pycache__/
+
+# plots shown in the README
+!docs/*.png

@@ -7,6 +7,33 @@ central exclusive production (gg → γγ), γγ → e⁺e⁻ and the γγ → �
 This is an independent study based on privately generated Monte Carlo samples.
 It contains no experimental data and no detector simulation.
 
+## Results
+
+### NLO vs LO
+
+<img src="docs/nlo_vs_lo_mass.png" alt="Diphoton mass at LO and NLO, with the NLO/LO ratio" width="450">
+
+Light-by-light signal at leading and next-to-leading order. NLO raises the total
+cross section from 138.7 to 149.3 nb, about 8%. The effect is biggest at low mass
+and almost disappears above 20 GeV.
+
+### CEP background
+
+<img src="docs/cep_vs_lbyl_acoplanarity.png" alt="Acoplanarity of CEP and light-by-light photon pairs" width="450">
+
+CEP also gives two photons, so it looks like the signal. The difference is in the
+angle between them: light-by-light photons fly almost back to back (low
+acoplanarity), while CEP has a long tail. Both samples are normalized to 1 and
+shown for acoplanarity above 0.01.
+
+### Pion background
+
+<img src="docs/pions_cross_section.png" alt="Cross section for pion pairs as a function of pT" width="450">
+
+Each π⁰ decays into two photons, so a pion pair can fake the signal when only one
+photon from each pion is seen. The cross section drops very fast with
+p<sub>T</sub>. At 2 GeV (red line) only about 90 nb is left.
+
 ## Contents
 
 | Directory | Description |
