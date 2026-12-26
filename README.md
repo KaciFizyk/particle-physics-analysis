@@ -5,8 +5,7 @@ ultraperipheral Pb+Pb collisions: light-by-light scattering (γγ → γγ),
 central exclusive production (gg → γγ) and γγ → e⁺e⁻.
 
 This is an independent study based on privately generated Monte Carlo samples.
-It contains no experimental data and no detector simulation, and it is not a
-result of any experimental collaboration.
+It contains no experimental data and no detector simulation.
 
 ## Contents
 
