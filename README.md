@@ -2,7 +2,7 @@
 
 ROOT macros for generator-level studies of photon-pair production in
 ultraperipheral Pb+Pb collisions: light-by-light scattering (γγ → γγ),
-central exclusive production (gg → γγ) and γγ → e⁺e⁻.
+central exclusive production (gg → γγ), γγ → e⁺e⁻ and the γγ → π⁰π⁰ background.
 
 This is an independent study based on privately generated Monte Carlo samples.
 It contains no experimental data and no detector simulation.
@@ -14,9 +14,11 @@ It contains no experimental data and no detector simulation.
 | `cep/analysis` | Event selection and histograms for CEP gg → γγ (SuperChic) |
 | `cep/plotting` | PDF comparisons, PDF uncertainties, CEP vs. light-by-light |
 | `lbyl/analysis` | Light-by-light signal from SuperChic and Upcgen |
-| `lbyl/plotting` | Inclusive vs. 0n0n ion breakup |
+| `lbyl/plotting` | Inclusive vs. 0n0n ion breakup; signal comparisons with ratio panels (Python) |
 | `yytoee` | γγ → e⁺e⁻ (SuperChic) |
-| `nlo` | Differential light-by-light cross sections (LbLatNLO) |
+| `nlo` | Differential light-by-light cross sections (LbLatNLO) and NLO/LO ratios (Python) |
+| `pions` | γγ → π⁰π⁰ background from UPCgen, compared with the signal and CEP |
+| `converters` | LHE → ROOT (C++) and HepMC → ROOT (Python) |
 
 ## Usage
 
@@ -26,7 +28,21 @@ macros from the repository root, for example:
 
 ```bash
 root -l -b -q lbyl/analysis/gammagamma_macro_superchic.C
+python3 lbyl/plotting/comparison.py --mode 2
 ```
+
+Python scripts need PyROOT; `pions/cross_vs_pt.py` needs NumPy and Matplotlib.
+
+Converting generator output:
+
+```bash
+make -C converters
+./converters/lhe_to_root_new input.lhe output.root
+python3 converters/hepmc_to_root.py input.hepmc output.root
+```
+
+For the NLO/LO comparison, run `nlo/MC_histograms_NLO.C` once per sample,
+changing the input file and `sigma_MC` in the macro.
 
 The analysis macros read a `TTree` named `Tree` with per-event vectors such as
 `px`, `py`, `pz`, `E` and `pdg`. Histograms are written to `outputs/`, and plots
