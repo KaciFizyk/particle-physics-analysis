@@ -1,0 +1,19 @@
+# samples and results stay local
+samples/**
+outputs/**
+!samples/**/
+!outputs/**/
+!**/.gitkeep
+
+*.root
+*.lhe
+*.hepmc
+*.dat
+*.log
+*.pdf
+*.png
+
+# ROOT / ACLiC build files
+*_C.d
+*_C.so
+*_C_ACLiC_dict_rdict.pcm
