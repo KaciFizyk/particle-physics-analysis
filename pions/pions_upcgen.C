@@ -104,6 +104,7 @@ void pions_upcgen(){ //main macro
     // CUT
 
     TH1F *h_eta = new TH1F("h_eta", "Pseudorapidity; #eta; Events / 0.6", 10, -3, 3);
+    TH1F *h_rapidity = new TH1F("h_rapidity", "Rapidity; y; Events / 0.6", 10, -3, 3);
     TH1F *h_delta_phi = new TH1F("h_delta_phi", "#Delta #phi; #Delta #phi; Events / 0.01", 20, 3, 3.2);
     TH1F *h_acoplanarity = new TH1F("h_acoplanarity", "Acoplanarity; 1-|#Delta #phi / #pi|; Events / 0.005", 24, 0, 0.12);
     TH1F *h_cos_theta = new TH1F("h_cos_theta", "|cos(#theta *)|; |cos(#theta *)|; Events / 0.1", 10, 0, 1 );
@@ -324,6 +325,8 @@ void pions_upcgen(){ //main macro
 
                     h_eta->Fill(photon_from_pion1.Eta());
                     h_eta->Fill(photon_from_pion2.Eta());
+                    h_rapidity->Fill(photon_from_pion1.Rapidity());
+                    h_rapidity->Fill(photon_from_pion2.Rapidity());
                     h_invmass->Fill((photon_from_pion1+photon_from_pion2).M());
                     h_total_pt->Fill((photon_from_pion1+photon_from_pion2).Pt());
                     h_delta_phi->Fill(delta_phi);
@@ -421,6 +424,7 @@ void pions_upcgen(){ //main macro
     TDirectory *dir3 = maindir->mkdir("Second Type Background");
     dir3->cd();
     h_eta->Write();
+    h_rapidity->Write();
 	h_delta_phi->Write();
     h_acoplanarity->Write();
     h_invmass->Write();

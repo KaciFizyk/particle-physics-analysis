@@ -4,7 +4,7 @@
 
 void gammagamma_macro_superchic_single(TString inputFile, TString outputFile) {
 
-    TFile *file = TFile::Open("samples/cep/evrec_cep-incoh_MMHT2015qed_nnlo.root"); // opens root file
+    TFile *file = TFile::Open(inputFile); // opens root file
     
     TTree *tree = (TTree*)file->Get("Tree");
     
@@ -222,9 +222,7 @@ void gammagamma_macro_superchic_single(TString inputFile, TString outputFile) {
 
     //////// ======== HISTOGRAMS SAVING TO NEW .ROOT FILE ======== /////////
 
-    TString full_path = directory + output_filename;
-    
-    TFile *newfile = new TFile(full_path, "RECREATE");
+    TFile *newfile = new TFile(outputFile, "RECREATE");
 
     newfile->cd();
 
@@ -283,12 +281,12 @@ void gammagamma_macro_superchic_single(TString inputFile, TString outputFile) {
 	
 }
 
-void gammagamma_macro_superchic_auto() {
+void gammagamma_macro_auto() {
 
     std::vector<TString> inputFiles = {
-        "samples/cep/evrec_cep-incoh_MMHT2015qed_nnlo.root",
-        "samples/cep/evrec_cep-incoh_MMHT2015qed_nnlo_1.root",
-        "samples/cep/evrec_cep-incoh_MMHT2015qed_nnlo_2.root",
+        "samples/cep/evrec_cep-incoh_MMHT2015qed_nnlo_0_50k.root",
+        "samples/cep/evrec_cep-incoh_MMHT2015qed_nnlo_1_50k.root",
+        "samples/cep/evrec_cep-incoh_MMHT2015qed_nnlo_2_50k.root",
     };
 
     TString outputDirectory = "outputs/cep/";

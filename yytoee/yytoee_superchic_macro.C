@@ -88,8 +88,8 @@ void yytoee_superchic_macro(){ //main macro
     // h_cutflow->GetXaxis()->SetBinLabel(3,"p_{T}^{ee} < 1 GeV + Aco < 0.01");            //signal region
     h_cutflow->GetXaxis()->SetBinLabel(3, "p_{T}^{ee} < 1 GeV + Aco > 0.01");              //control region
     
-    TH1F *h_truth_e_pt = new TH1F("h_truth_e_pt", ";electron p_{T}^{truth} [GeV]; Events", 11, bins_pt);
     Double_t bins_pt[12] = {0., 1., 2., 3., 4., 5., 7., 10., 15., 20., 25., 50. };
+    TH1F *h_truth_e_pt = new TH1F("h_truth_e_pt", ";electron p_{T}^{truth} [GeV]; Events", 11, bins_pt);
 
 
     //////// ======== MAIN LOOP ======== /////////
