@@ -11,7 +11,7 @@ It contains no experimental data and no detector simulation.
 
 ### NLO vs LO
 
-<img src="docs/nlo_vs_lo_mass.png" alt="Diphoton mass at LO and NLO, with the NLO/LO ratio" width="450">
+<img src="docs/nlo_vs_lo_mass.png" alt="Diphoton mass at LO and NLO, with the NLO/LO ratio" width="300">
 
 Light-by-light signal at leading and next-to-leading order. NLO raises the total
 cross section from 138.7 to 149.3 nb, about 8%. The effect is biggest at low mass
@@ -19,7 +19,7 @@ and almost disappears above 20 GeV.
 
 ### CEP background
 
-<img src="docs/cep_vs_lbyl_acoplanarity.png" alt="Acoplanarity of CEP and light-by-light photon pairs" width="450">
+<img src="docs/cep_vs_lbyl_acoplanarity.png" alt="Acoplanarity of CEP and light-by-light photon pairs" width="300">
 
 CEP also gives two photons, so it looks like the signal. The difference is in the
 angle between them: light-by-light photons fly almost back to back (low
@@ -28,7 +28,7 @@ shown for acoplanarity above 0.01.
 
 ### Pion background
 
-<img src="docs/pions_cross_section.png" alt="Cross section for pion pairs as a function of pT" width="450">
+<img src="docs/pions_cross_section.png" alt="Cross section for pion pairs as a function of pT" width="300">
 
 Each π⁰ decays into two photons, so a pion pair can fake the signal when only one
 photon from each pion is seen. The cross section drops very fast with
